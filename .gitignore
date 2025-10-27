@@ -1,0 +1,8 @@
+.DS_Store
+build/
+bin/
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+log/*.log
